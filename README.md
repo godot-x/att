@@ -31,14 +31,14 @@ Starting with iOS 14.5, apps must request user authorization to track them or ac
 - Request tracking authorization from the user
 - Check current tracking authorization status
 - Signal-based callback for authorization result
-- Supports iOS 14.0+
+- Supports iOS 15.0+
 
 ### Version Information
 
 | Component | Version |
 |-----------|---------|
-| Godot | 4.7-stable |
-| Min iOS | 14.0 |
+| Godot | 4.8-stable |
+| Min iOS | 15.0 |
 
 ## Quick Start
 
@@ -262,7 +262,7 @@ Helper class for status comparison and utilities.
 No. App Tracking Transparency is an iOS-only feature. On Android, use the Advertising ID directly.
 
 **Q: What iOS version is required?**
-iOS 14.0+. On iOS versions below 14.0, the plugin returns `authorized` status as tracking was allowed by default.
+iOS 15.0 or later.
 
 **Q: When should I request permission?**
 Request permission at an appropriate moment in your app flow, not immediately on launch. Apple recommends explaining why you need tracking before showing the dialog.
